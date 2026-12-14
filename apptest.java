@@ -1,5 +1,5 @@
 
-public class AppTest {
+public class apptest {
 
     public static void main(String[] args) {
 
